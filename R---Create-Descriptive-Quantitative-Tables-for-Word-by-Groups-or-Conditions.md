@@ -1,3 +1,4 @@
+```
 demo_cuant <- demo_esp %>%
   
   # Select and rename variables
@@ -47,3 +48,4 @@ demo_cuant_final <- d1 %>%
   cbind(d2)
 
 #write.table(demo_cuant_final, file="demo_cuant_grupos.txt", sep=",", quote = FALSE, row.names = FALSE)
+```
